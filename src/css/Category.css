@@ -1,0 +1,11 @@
+#carouselExample{
+    margin-right: 50px;
+    margin-left: 50px;
+}
+.catShopBtnContainer{
+    display: flex;
+    justify-content: center;
+}
+.carousel-control-prev, .carousel-control-next{
+    height: 68%;
+}

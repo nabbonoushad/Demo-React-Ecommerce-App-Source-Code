@@ -1,0 +1,44 @@
+.featuredHeader, .latestHeader{
+    text-align: center;
+    font-family: auto;
+}
+.line{
+    height: 5px;
+    background-color: green;
+    border: none;
+    width: 132px;
+}
+.lineDiv{
+    display: flex;
+    justify-content: center;
+}
+.prodContainer{
+    margin-left: 12px;
+    margin-right: 12px;
+}
+.card-title{
+    text-align: center;
+}
+.price{
+    text-align: center;
+}
+.transparent-hr{
+    color: transparent;
+}
+.related{
+    text-align: center;
+    font-family: auto;
+}
+a{
+    cursor: pointer;
+}
+.productCard {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.productCard:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}

@@ -1,0 +1,147 @@
+{
+    "keyboard":{
+        "T-WOLF T15 104 Keys USB Wired Keyboard": {
+            "id": 1,
+            "image": "/t15-01-500x500.webp",
+            "price": 50
+        }, 
+        "Havit KB2006 USB Exquisite Keyboard": {
+            "id": 2,
+            "image": "/kb2006-01-500x500.webp",
+            "price": 50
+        }
+    },
+    "mouse":{
+        "A4TECH OP-720 USB Wired Mouse": {
+            "id": 3,
+            "image": "/op-720-01-500x500.jpg",
+            "price": 50
+        },
+        "A4TECH OP-330 USB Wired Mouse": {
+            "id": 4,
+            "image": "/op-330-01-500x500.jpg",
+             "price": 50
+        }
+    },
+    "monitor": {
+        "Samsung LS22D300GAW 21.5' 100Hz FHD IPS Monitor": {
+            "id": 5,
+            "image": "/ls22d300gaw-01-500x500.webp",
+            "price": 100
+        },
+        "Samsung LS19A330NHW 19' LED Monitor": {
+            "id": 6,
+            "image": "/ls19a330nhwxxl-01-500x500.webp",
+            "price": 100
+        }
+    },
+    "pc": {
+        "AMD Ryzen 5 3400G Processor Gaming Desktop PC": {
+            "id": 7,
+            "image": "/amd-ryzen-5-3400g-processor-desktop-pc-003-500x500.webp",
+            "price": 1000
+        },
+        "AMD Ryzen 5 5600G Desktop PC": {
+            "id": 8,
+            "image": "/amd-ryzen-5-5600g-desktop-pc-003-500x500.webp",
+            "price": 1000
+        }
+    },
+    "headphone": {
+        "Razer BlackShark V2 X 3.5mm Multi-Platform 7.1 Esports Headphone": {
+            "id": 21,
+            "image": "/blackshark-v2-x-00001-500x500.webp",
+            "price": 100
+        },
+        "Razer Kraken V3 X Wired USB Gaming Headset": {
+            "id": 22,
+            "image": "/kraken-v3-x-010-500x500.jpg",
+            "price": 100
+        }
+    },
+    "camera": {
+        "Sony ZV-1 II 21.0MP Digital Camera": {
+            "id": 9,
+            "image": "/zv-1-ii-01-500x500.webp",
+            "price": 1000
+        },
+        "Canon PowerShot G7 X Mark III 20.2MP Digital Camera": {
+            "id": 10,
+            "image": "/powershot-g7-x-mark-iii-01-500x500.webp",
+            "price": 1000
+        }
+    },
+    "networking": {
+        "Starlink Mini Kit": {
+            "id": 11,
+            "image": "/starlink-mini-500x500.webp",
+            "price": 217
+        },
+        "WAVLINK WL-WN578R2 AERIAL S2-N300 Wireless Range Extender": {
+            "id": 12,
+            "image": "/wl-wn578r2-500x500.jpg",
+            "price": 100
+        }
+    },
+    "component": {
+        "MaxGreen M19 ARGB 120mm Casing Fan": {
+            "id": 13,
+            "image": "/m19-01-500x500.webp",
+            "price": 50
+        },
+        "Deepcool RF 120 R Red LED Case Fan": {
+            "id": 14,
+            "image": "/deepcool-rf-120r-red-led-case-fan-01-500x500.jpg",
+            "price": 50
+        }
+    },
+    
+    "security": {
+        "Meari S1 Plus 3MP Indoor Pan/Tilt Portable WiFi Camera": {
+            "id": 15,
+            "image": "/s1-plus-01-500x500.webp",
+            "price": 50
+        },
+        "ZKTeco EX-802 Exit Button": {
+            "id": 16,
+            "image": "/ex-802-500x500.webp",
+            "price": 50
+        }
+    },
+    "mobile": {
+        "iPhone 17": {
+            "id": 17,
+            "image": "/iphone-17-lavender-02-500x500.webp",
+            "price": 899
+        },
+        "iPhone 17 Pro": {
+            "id": 18,
+            "image": "/iphone-17-pro-silver-02-500x500.webp",
+            "price": 1099
+        }
+    },
+    "laptop": {
+        "HP 15-fd0288TU Core i3 13th Gen 15.6' FHD Laptop": {
+            "id": 19,
+            "image": "/15-fd0288tu-01-500x500.webp",
+            "price": 500
+        },
+        "Lenovo IdeaPad Slim 3 14ABR8 Ryzen 7 5825U 14' FHD Laptop": {
+            "id": 20,
+            "image": "/ideapad-slim-3-14abr8-front-01-500x500.webp",
+            "price": 500
+        }
+    },
+    "accessories": {
+        "Razer BlackShark V2 X 3.5mm Multi-Platform 7.1 Esports Headphone": {
+            "id": 21,
+            "image": "/blackshark-v2-x-00001-500x500.webp",
+            "price": 100
+        },
+        "Razer Kraken V3 X Wired USB Gaming Headset": {
+            "id": 22,
+            "image": "/kraken-v3-x-010-500x500.jpg",
+            "price": 100
+        }
+    }
+}

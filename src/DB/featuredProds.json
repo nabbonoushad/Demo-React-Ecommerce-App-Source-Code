@@ -1,0 +1,52 @@
+{
+    "monitor": {
+        "Samsung LS22D300GAW 21.5' 100Hz FHD IPS Monitor": {
+            "id": 5,
+            "image": "/ls22d300gaw-01-500x500.webp",
+            "price": 100
+        }
+    },
+    "pc": {
+        "AMD Ryzen 5 3400G Processor Gaming Desktop PC": {
+            "id": 7,
+            "image": "/amd-ryzen-5-3400g-processor-desktop-pc-003-500x500.webp",
+            "price": 1000
+        }
+    },
+    "camera": {
+        "Canon PowerShot G7 X Mark III 20.2MP Digital Camera": {
+            "id": 10,
+            "image": "/powershot-g7-x-mark-iii-01-500x500.webp",
+            "price": 1000
+        }
+    },
+    "networking": {
+        "Starlink Mini Kit": {
+            "id": 11,
+            "image": "/starlink-mini-500x500.webp",
+            "price": 217
+        }
+    },
+
+    "mobile": {
+        "iPhone 17 Pro": {
+            "id": 18,
+            "image": "/iphone-17-pro-silver-02-500x500.webp",
+            "price": 1099
+        }
+    },
+    "laptop": {
+        "Lenovo IdeaPad Slim 3 14ABR8 Ryzen 7 5825U 14' FHD Laptop": {
+            "id": 20,
+            "image": "/ideapad-slim-3-14abr8-front-01-500x500.webp",
+            "price": 500
+        }
+    },
+    "accessories": {
+        "Razer BlackShark V2 X 3.5mm Multi-Platform 7.1 Esports Headphone": {
+            "id": 21,
+            "image": "/blackshark-v2-x-00001-500x500.webp",
+            "price": 100
+        }
+    }
+}
